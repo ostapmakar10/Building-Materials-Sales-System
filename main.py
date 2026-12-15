@@ -1,6 +1,5 @@
 
 
-import tabulate
 from data.sklad import base_items
 from logic.operation import catalog
 
@@ -28,6 +27,7 @@ def menu():
         match user:
             case '1':
                 catalog(base_items)
+
 
 
 
