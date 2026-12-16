@@ -1,4 +1,3 @@
-
 import tabulate
 from data.sklad import base_items
 from logic.operation import*
@@ -31,6 +30,11 @@ def menu():
                 add_product(base_items)
             case '3':
                 change_product(base_items)
+            case '4':
+                delete_item(base_items)
+            case '5':
+                search_item(base_items)
+
 
 
 
