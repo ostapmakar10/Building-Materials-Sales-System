@@ -1,7 +1,7 @@
 
-
+import tabulate
 from data.sklad import base_items
-from logic.operation import catalog
+from logic.operation import*
 
 def menu():
     while True:
@@ -27,6 +27,10 @@ def menu():
         match user:
             case '1':
                 catalog(base_items)
+            case '2':
+                add_product(base_items)
+            case '3':
+                change_product(base_items)
 
 
 
