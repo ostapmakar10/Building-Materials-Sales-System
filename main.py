@@ -1,6 +1,7 @@
 import tabulate
 from data.sklad import base_items
-from logic.operation import*
+from logic.operation import *
+
 
 def menu():
     while True:
@@ -14,15 +15,16 @@ def menu():
         print("  4. Видалити товар")
         print("  5. Пошук товарів за параметрами")
         print("\n [ПРОДАЖІ ТА КЛІЄНТИ]")
-        print("  6. Оформити продаж / замовлення")
-        print("  7. Оформити повернення товару")
-        print("  8. Управління клієнтами (додати / переглянути)")
-        print("  9. Переглянути історію замовлень")
+        print("  6. Поповнити баланс")
+        print("  7. Оформити  замовлення")
+        print("  8. Оформити повернення товару")
+        print("  9. Управління клієнтами (додати / переглянути)")
+        print("  10. Переглянути історію замовлень")
         print("\n [АНАЛІТИКА]")
         print("----------------------------------------------")
         print("  0. Вихід з програми")
         print("==============================================")
-        user=input("зробіть свій вибір")
+        user = input("зробіть свій вибір").strip()
         match user:
             case '1':
                 catalog(base_items)
@@ -34,13 +36,16 @@ def menu():
                 delete_item(base_items)
             case '5':
                 search_item(base_items)
+            case '6':
+                balance_update(balance)
+                pass
+            case '7':
+                pushacare_item(base_items)
+            case '8':
+                undo_item(base_items)
 
-
-
-
-
-
-
+            case '0':
+                break
 
 
 if __name__ == '__main__':
